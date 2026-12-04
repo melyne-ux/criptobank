@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+}
+header {
+    background: #14213d;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    color:  #ffff
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+nav a:hover {
+    color: lch(100% 0.01 296.81);
+}
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+h2 {
+    margin-bottom: 20px;
+    color: #14213d;
+}
+.resumo {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    flex: 1;
+    background: #14213d;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card p {
+    font-size: 24px;
+    margin-top: 12px;
+    color: lch(96.54% 0.01 296.81);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+th {
+    background: #14213d;
+    color: white;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+button {
+    padding: 13px;
+    background:  #14213d;
+    color: #ffffff;
+    border: none;
+   border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background:  l#14213d;
+}
+#mensagem, #mensagemCadastro {
+    margin-top: 15px;
+    font-weight: bold;
+}
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
